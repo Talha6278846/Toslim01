@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
-    "version": "1.20.1",
+    "ip": "PerzaanSMP.aternos.me",
+    "port": 11605,
+    "version": "1.26.4",
     "try-creative": false
   },
   "position": {
